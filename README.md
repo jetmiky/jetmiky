@@ -87,5 +87,9 @@ Web application for generating and managing event certificates for Profesi Keuan
 
 <hr>
 
-<!-- Aktifkan baris di bawah setelah GitHub Action snake selesai jalan pertama kali -->
-<!-- ![Contribution Snake](https://raw.githubusercontent.com/jetmiky/jetmiky/output/github-contribution-grid-snake-dark.svg) -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jetmiky/jetmiky/output/github-contribution-grid-snake-dark.svg">
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/jetmiky/jetmiky/output/github-contribution-grid-snake.svg">
+  </picture>
+</div>
