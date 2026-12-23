@@ -4,9 +4,7 @@
   <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fjetmiky%2Fjetmiky&label=VISITORS&labelColor=%230F172A&countColor=%2314B8A6" alt="Profile visitors" />
   <br><br>
   <a href="https://x.com/bimajatmiko_"><img src="https://img.shields.io/badge/X-d5d5d5?style=for-the-badge&logo=x&logoColor=0A0209" alt="X profile @bimajatmiko_" /></a>
-  <!-- Uncomment & isi jika ingin ditampilkan publik -->
-  <!-- <a href="https://www.linkedin.com/in/USERNAME/"><img src="https://img.shields.io/badge/LinkedIn-d5d5d5?style=for-the-badge&logo=linkedin&logoColor=0A0209" alt="LinkedIn profile" /></a> -->
-  <!-- <a href="mailto:EMAIL_KAMU"><img src="https://img.shields.io/badge/Email-d5d5d5?style=for-the-badge&logo=gmail&logoColor=0A0209" alt="Email" /></a> -->
+  <a href="https://www.linkedin.com/in/bimajatmiko/"><img src="https://img.shields.io/badge/LinkedIn-d5d5d5?style=for-the-badge&logo=linkedin&logoColor=0A0209" alt="LinkedIn profile" /></a>
 </div>
 
 <br>
